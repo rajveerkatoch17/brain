@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+scikit-learn
+scikit-image
+pillow
+matplotlib
+# DICOM
+pydicom
+# Deep features
+torch
+torchvision
+timm
+# ANN index
+faiss-cpu
+# App
+streamlit
+# Utils
+pyyaml
+tqdm
+joblib
